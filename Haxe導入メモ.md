@@ -1,3 +1,0 @@
-# Abst
-# FlashDevelop
-# Documentation
